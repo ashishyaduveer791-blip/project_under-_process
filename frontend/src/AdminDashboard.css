@@ -1,0 +1,609 @@
+.admin-app {
+  min-height: 100vh;
+  display: flex;
+  background: #f4f6f3;
+  color: #17251d;
+}
+
+.admin-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 230px;
+  padding: 25px 17px;
+  background: #102f20;
+  color: white;
+}
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 7px 30px;
+}
+
+.admin-brand > div {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #5ec87d;
+  color: #103d25;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.admin-brand strong,
+.admin-brand span {
+  display: block;
+}
+
+.admin-brand strong {
+  font-size: 21px;
+}
+
+.admin-brand span {
+  color: #a5c8b0;
+  font-size: 11px;
+}
+
+.admin-sidebar nav {
+  display: grid;
+  gap: 6px;
+}
+
+.admin-sidebar nav button {
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #bad0c1;
+  text-align: left;
+}
+
+.admin-sidebar nav button.active,
+.admin-sidebar nav button:hover {
+  background: #1b4a31;
+  color: white;
+}
+
+.admin-main {
+  width: calc(100% - 230px);
+  margin-left: 230px;
+  padding: 30px;
+}
+
+.admin-header,
+.admin-stats,
+.admin-panel {
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-header p,
+.admin-panel-title p {
+  margin: 0 0 4px;
+  color: #398057;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .13em;
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.admin-header button {
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #d7ded8;
+  border-radius: 10px;
+  background: white;
+}
+
+.admin-stats {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+}
+
+.admin-stats article {
+  padding: 20px;
+  border: 1px solid #e0e5e0;
+  border-radius: 16px;
+  background: white;
+}
+
+.admin-stats article svg {
+  color: #237547;
+}
+
+.admin-stats span,
+.admin-stats strong {
+  display: block;
+}
+
+.admin-stats span {
+  margin-top: 12px;
+  color: #7b877e;
+  font-size: 12px;
+}
+
+.admin-stats strong {
+  margin-top: 4px;
+  font-size: 26px;
+}
+
+.admin-panel {
+  margin-top: 25px;
+  padding: 22px;
+  border: 1px solid #e0e5e0;
+  border-radius: 18px;
+  background: white;
+}
+
+.admin-panel-title h2 {
+  margin: 0 0 18px;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table-wrap th,
+.admin-table-wrap td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #edf0ed;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.admin-table-wrap th {
+  color: #78847b;
+  font-size: 10px;
+  letter-spacing: .06em;
+}
+
+.admin-status {
+  padding: 6px 8px;
+  border-radius: 7px;
+  background: #edf8f0;
+  color: #176b3a;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.shop-admin-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.shop-admin-grid article {
+  padding: 17px;
+  border: 1px solid #e3e7e3;
+  border-radius: 14px;
+}
+
+.shop-admin-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.shop-admin-top small {
+  color: #7c887f;
+  font-size: 9px;
+}
+
+.shop-admin-top h3 {
+  margin: 4px 0;
+}
+
+.shop-admin-grid article > p {
+  color: #78847b;
+  font-size: 12px;
+}
+
+.shop-online,
+.shop-offline {
+  height: fit-content;
+  padding: 6px 8px;
+  border-radius: 7px;
+  font-size: 9px;
+  font-weight: 900;
+}
+
+.shop-online {
+  background: #e9f7ed;
+  color: #176b3a;
+}
+
+.shop-offline {
+  background: #f0f1f0;
+  color: #727a74;
+}
+
+.shop-admin-meta {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #78847b;
+  font-size: 11px;
+}
+
+.admin-error {
+  max-width: 1250px;
+  margin: 15px auto;
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff0f0;
+  color: #a43a3a;
+}
+
+@media (max-width: 900px) {
+  .admin-sidebar {
+    display: none;
+  }
+
+  .admin-main {
+    width: 100%;
+    margin-left: 0;
+    padding: 18px;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .shop-admin-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.economics-panel {
+  max-width: 1250px;
+
+  margin: 25px auto 0;
+
+  padding: 24px;
+
+  border: 1px solid #cddfd2;
+  border-radius: 20px;
+
+  background: #f8fcf9;
+}
+
+.economics-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+.economics-heading p {
+  margin: 0 0 4px;
+
+  color: #318052;
+
+  font-size: 10px;
+  font-weight: 900;
+
+  letter-spacing: .13em;
+}
+
+.economics-heading h2 {
+  margin: 0;
+}
+
+.economics-heading > span {
+  padding: 7px 10px;
+
+  border-radius: 999px;
+
+  background: #e8f4eb;
+  color: #39724d;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.economics-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 12px;
+}
+
+.economics-grid article {
+  padding: 18px;
+
+  border: 1px solid #dde7df;
+  border-radius: 14px;
+
+  background: white;
+}
+
+.economics-grid span,
+.economics-grid strong,
+.economics-grid small {
+  display: block;
+}
+
+.economics-grid span {
+  color: #78847b;
+
+  font-size: 11px;
+}
+
+.economics-grid strong {
+  margin: 7px 0;
+
+  font-size: 24px;
+}
+
+.economics-grid small {
+  color: #89928b;
+
+  font-size: 10px;
+}
+
+.economics-grid .revenue-card {
+  border-color: #8dc69d;
+
+  background: #eaf7ee;
+}
+
+.economics-grid .revenue-card strong {
+  color: #176b3a;
+}
+
+.economics-formula {
+  margin-top: 15px;
+
+  padding: 15px 17px;
+
+  border-radius: 12px;
+
+  background: #153d27;
+  color: white;
+}
+
+.economics-formula span,
+.economics-formula strong {
+  display: block;
+}
+
+.economics-formula span {
+  color: #acd2b7;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: .1em;
+}
+
+.economics-formula strong {
+  margin-top: 4px;
+
+  font-size: 16px;
+}
+
+.economics-formula p {
+  margin: 8px 0 0;
+
+  color: #cce1d2;
+
+  font-size: 11px;
+}
+
+.order-revenue {
+  color: #176b3a;
+}
+
+@media (max-width: 850px) {
+  .economics-grid {
+    grid-template-columns:
+      1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .economics-grid {
+    grid-template-columns:
+      1fr;
+  }
+}
+
+.business-settings-panel {
+  max-width: 1250px;
+  margin: 25px auto 0;
+  padding: 24px;
+
+  border: 1px solid #dce4dd;
+  border-radius: 20px;
+
+  background: white;
+}
+
+.business-settings-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.business-settings-heading p {
+  margin: 0 0 4px;
+
+  color: #318052;
+
+  font-size: 10px;
+  font-weight: 900;
+
+  letter-spacing: .13em;
+}
+
+.business-settings-heading h2 {
+  margin: 0;
+}
+
+.business-settings-heading > span {
+  padding: 7px 10px;
+
+  border-radius: 999px;
+
+  background: #edf7ef;
+  color: #39724d;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.business-settings-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 14px;
+}
+
+.business-settings-grid label {
+  padding: 17px;
+
+  border: 1px solid #e1e6e2;
+  border-radius: 14px;
+
+  background: #f8faf8;
+}
+
+.business-settings-grid label > span {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #536158;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.business-settings-grid small {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #89938b;
+
+  font-size: 10px;
+}
+
+.setting-input {
+  min-height: 45px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 0 12px;
+
+  border: 1px solid #ccd6ce;
+  border-radius: 10px;
+
+  background: white;
+}
+
+.setting-input input {
+  width: 100%;
+
+  border: 0;
+  outline: 0;
+
+  background: transparent;
+
+  color: #17251d;
+
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.setting-input strong {
+  color: #176b3a;
+}
+
+.settings-actions {
+  margin-top: 17px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+}
+
+.settings-actions span {
+  color: #176b3a;
+
+  font-size: 12px;
+}
+
+.settings-actions button {
+  padding: 11px 18px;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: #176b3a;
+  color: white;
+
+  font-weight: 800;
+}
+
+.settings-note {
+  margin-top: 14px;
+
+  padding: 11px 13px;
+
+  border-radius: 9px;
+
+  background: #fff8e9;
+  color: #7b611e;
+
+  font-size: 11px;
+}
+
+@media (max-width: 800px) {
+  .business-settings-grid {
+    grid-template-columns: 1fr;
+  }
+}

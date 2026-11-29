@@ -1,0 +1,333 @@
+.welcome-page {
+  min-height: 100vh;
+  background: #f6f8f5;
+  color: #17251d;
+}
+
+.welcome-header {
+  max-width: 1250px;
+  min-height: 78px;
+  margin: auto;
+  padding: 12px 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.welcome-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.welcome-logo {
+  width: 45px;
+  height: 45px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 14px;
+
+  background: #176b3a;
+  color: white;
+
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.welcome-brand strong,
+.welcome-brand span {
+  display: block;
+}
+
+.welcome-brand strong {
+  font-size: 23px;
+}
+
+.welcome-brand span {
+  margin-top: 3px;
+  color: #77847b;
+  font-size: 11px;
+}
+
+.welcome-location {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #477158;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.welcome-main {
+  max-width: 1250px;
+  margin: auto;
+  padding: 40px 24px 80px;
+}
+
+.welcome-hero {
+  padding: 55px;
+
+  border-radius: 30px;
+
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(255, 255, 255, 0.14),
+      transparent 24%
+    ),
+    linear-gradient(
+      135deg,
+      #0d3f26,
+      #176b3a,
+      #26834d
+    );
+
+  color: white;
+}
+
+.welcome-badge {
+  display: inline-block;
+
+  padding: 7px 11px;
+
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  color: #c9ead2;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.welcome-hero h1 {
+  margin: 20px 0 15px;
+
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 0.98;
+
+  letter-spacing: -0.05em;
+}
+
+.welcome-hero h1 span {
+  color: #b8f0c7;
+}
+
+.welcome-hero > p {
+  max-width: 650px;
+
+  margin: 0;
+
+  color: #d7eadd;
+
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.role-section {
+  padding-top: 45px;
+}
+
+.role-heading > p,
+.welcome-flow > p {
+  margin: 0 0 5px;
+
+  color: #318052;
+
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+}
+
+.role-heading h2 {
+  margin: 0 0 20px;
+
+  font-size: 29px;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 14px;
+}
+
+.role-card {
+  min-height: 230px;
+
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+
+  border: 1px solid #dfe5df;
+  border-radius: 20px;
+
+  background: white;
+  color: #17251d;
+
+  text-align: left;
+
+  transition: 0.2s ease;
+}
+
+.role-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #8aba99;
+
+  box-shadow:
+    0 15px 35px
+    rgba(26, 77, 45, 0.1);
+}
+
+.role-icon {
+  width: 55px;
+  height: 55px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 17px;
+
+  background: #edf7ef;
+  color: #176b3a;
+}
+
+.role-copy {
+  margin-top: 22px;
+}
+
+.role-copy h3 {
+  margin: 0;
+
+  font-size: 20px;
+}
+
+.role-copy p {
+  margin: 8px 0 0;
+
+  color: #77827a;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.role-arrow {
+  margin-top: auto;
+
+  color: #176b3a;
+}
+
+.welcome-flow {
+  margin-top: 45px;
+
+  padding: 26px;
+
+  border: 1px solid #dfe5df;
+  border-radius: 20px;
+
+  background: white;
+}
+
+.flow-row {
+  display: flex;
+  align-items: center;
+
+  margin-top: 18px;
+}
+
+.flow-row > div {
+  min-width: 150px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+}
+
+.flow-row strong {
+  width: 34px;
+  height: 34px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #176b3a;
+  color: white;
+}
+
+.flow-row span {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.flow-row i {
+  flex: 1;
+
+  height: 1px;
+
+  margin: 0 15px;
+
+  border-top: 1px dashed #aebbb1;
+}
+
+@media (max-width: 900px) {
+  .role-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .flow-row {
+    align-items: flex-start;
+    flex-direction: column;
+
+    gap: 13px;
+  }
+
+  .flow-row i {
+    width: 1px;
+    height: 18px;
+
+    flex: none;
+
+    margin-left: 16px;
+
+    border-top: 0;
+    border-left: 1px dashed #aebbb1;
+  }
+}
+
+@media (max-width: 550px) {
+  .welcome-header,
+  .welcome-main {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .welcome-location {
+    display: none;
+  }
+
+  .welcome-hero {
+    padding: 32px 22px;
+  }
+
+  .welcome-hero h1 {
+    font-size: 43px;
+  }
+
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .role-card {
+    min-height: 180px;
+  }
+}
